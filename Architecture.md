@@ -1,0 +1,1 @@
+I chose an Event based architecture for this project as it is a small scale project. The whole architecture can be viewed on this [link](https://app.terrastruct.com/diagrams/1700407346#layer=15271970).
