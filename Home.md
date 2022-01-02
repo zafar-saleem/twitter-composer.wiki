@@ -19,5 +19,6 @@ Below is the stack I used in this project. Please follow the getting started sec
  - NPM/Yarn
  - Sublime Text
  - Mac OS X
+ - Heroku
  - Google Chrome Incognito
  - nodejs(16.9.1)
